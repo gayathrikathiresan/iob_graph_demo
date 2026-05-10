@@ -1,0 +1,12 @@
+﻿.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.env
+.idea/
+.vscode/
+.DS_Store
+cleaned/
+exports/
+transaction_graph.html
